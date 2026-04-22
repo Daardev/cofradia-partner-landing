@@ -1,0 +1,79 @@
+---
+const testimonials = [
+  {
+    name: "Carlos Méndez",
+    role: "CEO, TechStart Solutions",
+    image: "C",
+    content: "Cofradía Partner transformó nuestra visión en una plataforma digital que generó un 300% más leads en el primer trimestre. El equipo domina la IA aplicada a negocios reales.",
+    metric: "300%"
+  },
+  {
+    name: "Ana Beltran",
+    role: "Directora Marketing, RetailPlus",
+    image: "A",
+    content: "La profesionalidad y el enfoque en resultados superan cualquier expectativa. Nuestro e-commerce facturó 500K€ gracias a su estrategia digital y implementación técnica.",
+    metric: "500K€"
+  },
+  {
+    name: "Javier Serra",
+    role: "Fundador, DigitalFirst",
+    image: "J",
+    content: "Buscábamos un socio tecnológico real, no solo desarrolladores. Cofradía Partner entendió nuestro modelo de negocio y construyó soluciones que escalan con nosotros.",
+    metric: "24/7"
+  }
+];
+---
+
+<section id="testimonials" class="py-24 relative bg-gradient-to-b from-transparent via-slate-700/10 to-transparent">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl sm:text-5xl font-bold text-slate-200 mb-4">
+        Resultados que <span class="gradient-text-alt">hablan por sí solos</span>
+      </h2>
+      <p class="text-xl text-slate-400 max-w-2xl mx-auto">
+        Empresas que ya están creciendo con nuestra metodología
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      {testimonials.map((testimonial) => (
+        <div class="p-8 rounded-3xl bg-[#00010D]/80 border border-slate-500/5 hover:border-slate-500/30 transition-all duration-300">
+          <div class="flex items-center gap-1 mb-4">
+            {[1, 2, 3, 4, 5].map((star) => (
+              <svg key={star} xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-slate-400" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+            ))}
+          </div>
+          <p class="text-slate-400 mb-6 leading-relaxed">"{testimonial.content}"</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-slate-600 to-slate-500 flex items-center justify-center text-lg font-bold text-slate-200">
+              {testimonial.image}
+            </div>
+            <div>
+              <p class="font-semibold text-slate-200">{testimonial.name}</p>
+              <p class="text-sm text-slate-500">{testimonial.role}</p>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div class="mt-16 flex items-center justify-center gap-12 text-center">
+      <div>
+        <p class="text-4xl font-bold text-slate-200">150+</p>
+        <p class="text-sm text-slate-500">Proyectos completados</p>
+      </div>
+      <div class="w-px h-12 bg-slate-600/50"></div>
+      <div>
+        <p class="text-4xl font-bold text-slate-200">98%</p>
+        <p class="text-sm text-slate-500">Clientes satisfechos</p>
+      </div>
+      <div class="w-px h-12 bg-slate-600/50"></div>
+      <div>
+        <p class="text-4xl font-bold text-slate-200">24/7</p>
+        <p class="text-sm text-slate-500">Soporte continuo</p>
+      </div>
+    </div>
+  </div>
+</section>

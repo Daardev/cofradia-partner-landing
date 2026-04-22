@@ -1,0 +1,90 @@
+---
+const services = [
+  {
+    icon: "M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z",
+    title: "Desarrollo a Medida",
+    description: "Soluciones personalizadas que se adaptan perfectamente a tu negocio. Código limpio, escalable y optimizado.",
+    color: "slate"
+  },
+  {
+    icon: "M13 10V3L4 14h7v7l9-11h-7z",
+    title: "Inteligencia Artificial",
+    description: "Implementamos IA en tus procesos para automatizar tareas, mejorar decisiones y acelerar el crecimiento.",
+    color: "slate"
+  },
+  {
+    icon: "M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z",
+    title: "SEO y Visibilidad",
+    description: "Posicionamos tu marca en los primeros resultados. Estrategia SEO técnica y contenido que convierte.",
+    color: "slate"
+  },
+  {
+    icon: "M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z",
+    title: "Ciberseguridad",
+    description: "Protegemos tu negocio digital con protocolos avanzados. SSL, GDPR y auditoría continua.",
+    color: "slate"
+  },
+  {
+    icon: "M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z",
+    title: "UX/UI Design",
+    description: "Diseños intuitivos que enamoran a tus usuarios. Experiencias memorables que fidelizan.",
+    color: "slate"
+  },
+  {
+    icon: "M22 12h-4l-3 9L9 3l-3 9H2",
+    title: "Analytics y Métricas",
+    description: "Datos que importan. Implementamos dashboards personalizados para tomar decisiones informadas.",
+    color: "slate"
+  }
+];
+---
+
+<section id="services" class="py-32 relative overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-b from-[#00010D] via-slate-800/5 to-[#00010D]"></div>
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-slate-700/10 rounded-full blur-[120px]"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6">
+    <div class="text-center mb-20">
+      <div class="inline-flex items-center gap-2 px-4 py-2 mb-6 rounded-full border border-slate-500/20 bg-slate-700/10">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+        </svg>
+        <span class="text-sm text-slate-300 font-medium">Servicios Integrales</span>
+      </div>
+      <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-200 mb-6 tracking-tight">
+        Soluciones digitales con
+        <span class="block mt-2 gradient-text-alt">
+          enfoque en resultados
+        </span>
+      </h2>
+      <p class="text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed">
+        Combinamos tecnología de vanguardia con estrategia de negocio para impulsar tu empresa al siguiente nivel
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {services.map((service, index) => (
+        <div
+          class="group relative p-[1px] rounded-3xl overflow-hidden"
+          style={`animation-delay: ${index * 100}ms`}
+        >
+          <div class="absolute inset-0 bg-gradient-to-br from-slate-600/50 via-slate-500/30 to-slate-700/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="relative h-full bg-[#00010D]/90 rounded-3xl p-8 backdrop-blur-xl border border-slate-500/5 group-hover:border-transparent transition-all duration-300">
+            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-slate-600/20 to-slate-700/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 border border-slate-500/10">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d={service.icon} />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-200 mb-3 group-hover:text-white transition-colors duration-300">
+              {service.title}
+            </h3>
+            <p class="text-slate-400 leading-relaxed group-hover:text-slate-300 transition-colors duration-300">
+              {service.description}
+            </p>
+            <div class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-slate-500/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
